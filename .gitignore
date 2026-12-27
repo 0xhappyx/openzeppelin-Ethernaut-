@@ -1,0 +1,8 @@
+node_modules/
+.deps/
+.states/
+artifacts/
+cache/
+.env
+.env.*
+!.env.example
